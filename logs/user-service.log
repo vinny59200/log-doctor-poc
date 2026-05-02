@@ -1,0 +1,2 @@
+2026-05-02T10:13:57.100Z INFO  UserService traceId=abc-123 userId=42 Authenticated user 42
+2026-05-02T10:13:57.200Z INFO  UserService traceId=abc-123 userId=42 User has role CUSTOMER

@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: log-doctor-poc
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/logdoctor
+    username: logdoctor
+    password: logdoctor
+
+  flyway:
+    enabled: true
+
+  ai:
+    openai:
+      api-key: ${OPENROUTER_API_KEY}
+      base-url: https://openrouter.ai/api
+      chat:
+        options:
+          model: ${OPENROUTER_MODEL:openrouter/free}
+          temperature: 0.2
+          http-headers:
+            HTTP-Referer: http://localhost:8080
+            X-Title: Log Doctor POC
+
+app:
+  logs:
+    folder: ./logs

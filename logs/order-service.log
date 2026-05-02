@@ -1,0 +1,4 @@
+2026-05-02T10:13:58.100Z INFO  OrderService traceId=abc-123 userId=42 Fetching order ORD-987
+2026-05-02T10:13:58.200Z WARN  OrderService traceId=abc-123 userId=42 Order ORD-987 expired after reservation timeout
+2026-05-02T10:13:58.300Z INFO  OrderService traceId=abc-123 userId=42 Transition order ORD-987 from PENDING_PAYMENT to CANCELLED
+2026-05-02T10:13:58.500Z INFO  OrderService traceId=abc-123 userId=42 Published OrderCancelledEvent for ORD-987

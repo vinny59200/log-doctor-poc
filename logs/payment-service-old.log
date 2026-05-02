@@ -1,0 +1,5 @@
+2026-02-02T10:14:01.100Z INFO  PaymentService traceId=old-456 userId=99 Starting payment validation for orderId=ORD-111
+2026-02-02T10:14:01.450Z WARN  PaymentService traceId=old-456 userId=99 Order state received: CANCELLED
+2026-02-02T10:14:01.460Z ERROR PaymentService traceId=old-456 userId=99 Payment validation failed for orderId=ORD-111
+java.lang.IllegalStateException: Cannot validate payment because order state is CANCELLED
+2026-02-02T10:14:01.700Z INFO  PaymentService traceId=old-456 userId=99 Returning HTTP 409 to client

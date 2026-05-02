@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: log-doctor-postgres
+    environment:
+      POSTGRES_DB: logdoctor
+      POSTGRES_USER: logdoctor
+      POSTGRES_PASSWORD: logdoctor
+    ports:
+      - "5432:5432"
+    volumes:
+      - logdoctor_pgdata:/var/lib/postgresql/data
+
+volumes:
+  logdoctor_pgdata:

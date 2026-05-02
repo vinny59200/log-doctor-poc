@@ -1,0 +1,8 @@
+2026-05-02T10:14:01.100Z INFO  PaymentService traceId=abc-123 userId=42 Starting payment validation for orderId=ORD-987
+2026-05-02T10:14:01.230Z INFO  PaymentService traceId=abc-123 userId=42 Calling order-service to check order state
+2026-05-02T10:14:01.450Z WARN  PaymentService traceId=abc-123 userId=42 Order state received: CANCELLED
+2026-05-02T10:14:01.460Z ERROR PaymentService traceId=abc-123 userId=42 Payment validation failed for orderId=ORD-987
+java.lang.IllegalStateException: Cannot validate payment because order state is CANCELLED
+    at com.acme.payment.PaymentValidator.validate(PaymentValidator.java:87)
+    at com.acme.payment.PaymentController.pay(PaymentController.java:42)
+2026-05-02T10:14:01.700Z INFO  PaymentService traceId=abc-123 userId=42 Returning HTTP 409 to client
